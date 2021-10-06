@@ -7,6 +7,16 @@ For this reason, the z coordinates of most position objects tend to have large v
 
 (At least) The following objects are in the Earth coordinate system:
 * The neutrino vertex position: `eventPtr->Nu_Interaction[0].posnu`
-* The antenna and string positions: `detectoPtr->stations[i].strings[ii].antennas[iii]`
+* The station, string, and antenna positions: `detectoPtr->stations[i].strings[ii].antennas[iii]`
+
+This Earth-centered coordinate system is right handed, with the \hat{+z} axis pointing toward the south pole.
+* Phi = 0 &deg; = \hat{x}
+* Phi = 90 &deg = \hat{y}
+* Phi = 180 &deg = \hat{-x}
+* Phi = 270 &deg = \hat{-y}
+
+* Theta = 0 &deg; = \hat{z}
+* Theta = 180 &deg = \hat{-z}
+
 
 ## Neutrino Properties
