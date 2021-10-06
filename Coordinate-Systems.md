@@ -1,8 +1,8 @@
 The goal of this page is to try and describe the various coordinate systems used in AraSim.
 
 As a general rule, distances are measured in units of meters and angles are measured in radians. Coordinate systems are almost always right handed, meaning:
-* Phi = 0 &deg; = \hat{x}; Phi = 90 &deg; = \hat{y}; Phi = 180 &deg; = \hat{-x}; Phi = 270 &deg; = \hat{-y}
-* Theta = 0 &deg; = \hat{z}; Theta = 180 &deg; = \hat{-z}
+* The azimuthal angle `phi` = 0 &deg; = \hat{x}; `phi` = 90 &deg; = \hat{y}; `phi` = 180 &deg; = \hat{-x}; `phi` = 270 &deg; = \hat{-y}
+* The zenith angle `theta` = 0 &deg; = \hat{z}; `theta` = 180 &deg; = \hat{-z}
 
 
 ## Vertex and Antenna Positions
