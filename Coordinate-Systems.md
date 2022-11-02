@@ -57,3 +57,7 @@ The most common neutrino property of interest in the neutrino direction. This is
 You can access this variable by doing `eventPtr->Nu_Interaction[0].nnu`.
 
 The `nnu` variable specifies *where the neutrino is going*. *Not* where the neutrino came from. It is a right-handed coordinate system with the same directional conventions, meaning theta = 0 &deg; = \hat{+z}. This means that if a neutrino has theta = 0 &deg;, it is *traveling* straight up; meaning it *came from* straight down.
+
+Another property of interest is the neutrino position. How to extract the neutrino position can be seen in the section above (Vertex and Antenna Positions). 
+
+It is also possible to set the vertex position using the `PickExact `function in Primaries.cc. This is controlled in the setup file by using `INTERACTION_MODE=2`. To set a specific position, use the `POSNU_R` (distance from the center of the station), `POSNU_THETA` (zenith angle, measured from 0 to pi), and `POSNU_PHI` (azimuth angle, from 0 to 2*pi).
