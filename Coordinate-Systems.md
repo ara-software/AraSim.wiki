@@ -60,4 +60,4 @@ The `nnu` variable specifies *where the neutrino is going*. *Not* where the neut
 
 Another property of interest is the neutrino position. How to extract the neutrino position can be seen in the section above (Vertex and Antenna Positions). 
 
-It is also possible to set the vertex position using the `PickExact `function in Primaries.cc. This is controlled in the setup file by using `INTERACTION_MODE=2`. To set a specific position, use the `POSNU_R` (distance from the center of the station), `POSNU_THETA` (zenith angle, measured from 0 to pi), and `POSNU_PHI` (azimuth angle, from 0 to 2*pi).
+It is also possible to set the vertex position using the `PickExact` function in Primaries.cc. This is controlled in the setup file by using `INTERACTION_MODE=2`. To set a specific position, use the `POSNU_R` (distance from the center of the station), `POSNU_THETA` (zenith angle, measured from 0 to pi), and `POSNU_PHI` (azimuth angle, from 0 to 2*pi).
