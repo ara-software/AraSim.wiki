@@ -14,8 +14,6 @@ __ANSI Standard C++ Only__
 
 Usage of the ANSI C++ standard helps to preserve backwards compatibility with older compilers.
 
-Avoid auto pointers if you can. They are nice, but really only work in >=C++11, and that is not standard in physics yet (unfortunately).
-
 ## Development Conventions
 
 Concerning the workflow, keep it simple.
